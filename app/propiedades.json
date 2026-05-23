@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "titulo": "Casa Amplia con Cisterna",
+    "precio": 85000,
+    "ubicacion": "Sector Norte, Av. Metropolitana",
+    "habitaciones": 3,
+    "garage": "Sí, para 2 autos",
+    "acabados": "Porcelanato y mesones de granito",
+    "imagen": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 2,
+    "titulo": "Departamento Ejecutivo",
+    "precio": 45000,
+    "ubicacion": "Avenida Manabí",
+    "habitaciones": 2,
+    "garage": "No tiene",
+    "acabados": "Cerámica estándar, excelente estado",
+    "imagen": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 3,
+    "titulo": "Terreno Vacacional Vista al Mar",
+    "precio": 32000,
+    "ubicacion": "Crucita, Sector La Loma",
+    "habitaciones": 0,
+    "garage": "Espacio abierto",
+    "acabados": "Listo para construir, cuenta con escrituras",
+    "imagen": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop&q=80"
+  }
+]
